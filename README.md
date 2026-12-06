@@ -1,141 +1,153 @@
-<!-- Replace every YOUR_GITHUB_USERNAME, YOUR_LINKEDIN_ID, YOUR_LEETCODE_ID, YOUR_CODECHEF_ID below -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ramanarajarajan%20T&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20ML%20Engineer%20%7C%20Full-Stack%20Builder&descAlignY=58&descSize=16" alt="header" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:238636,100:39d353&height=220&section=header&text=Ramanarajarajan%20T&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Building%20projects%20step%20by%20step&descSize=18&descAlignY=58" width="100%" alt="header" />
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=Building+ML+systems+that+people+can+actually+use;Turning+data+into+explainable+insights;B.Tech+AI+%26+Data+Science+%40+KPR+Institute;Currently+exploring+Applied+AI+%26+Full-Stack+ML" alt="Typing SVG" />
+<a href="https://github.com/ramana-hub15">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Ramanarajarajan;AI+%26+DS+Student+%40+KPR+Institute;Interested+in+Machine+Learning+%26+Data+Analytics;Building+projects+step+by+step+%F0%9F%8C%BF" alt="Typing SVG" />
 </a>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN_ID)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ramanarajarajan@gmail.com)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/YOUR_LEETCODE_ID)
-[![CodeChef](https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white)](https://www.codechef.com/users/YOUR_CODECHEF_ID)
-
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=Profile%20Views&color=0e75b6&style=flat)
+<a href="https://www.linkedin.com/in/ramanarajarajan-t-201944330">
+  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39d353" alt="LinkedIn"/>
+</a>
+<a href="mailto:ramanarajarajan@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353" alt="Gmail"/>
+</a>
+<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME">
+  <img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=39d353" alt="LeetCode"/>
+</a>
+<a href="https://www.codechef.com/users/YOUR_CODECHEF_USERNAME">
+  <img src="https://img.shields.io/badge/CodeChef-0d1117?style=for-the-badge&logo=codechef&logoColor=39d353" alt="CodeChef"/>
+</a>
+<img src="https://komarev.com/ghpvc/?username=ramana-hub15&label=Profile%20Views&color=238636&style=for-the-badge" alt="views"/>
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## 🌱 About Me
 
 ```python
 class Ramanarajarajan:
     def __init__(self):
-        self.role      = "AI & Data Science Undergraduate"
+        self.github    = "ramana-hub15"
+        self.role      = "B.Tech AI & Data Science Student (2024 – 2028)"
         self.college   = "KPR Institute of Engineering and Technology, Coimbatore"
         self.cgpa      = 8.66
-        self.graduating = 2028
-        self.focus     = ["Machine Learning", "Applied AI", "Data Analytics", "Full-Stack Development"]
-        self.location  = "Tamil Nadu, India 🇮🇳"
+        self.focus     = ["Machine Learning", "Applied AI", "Data Analytics", "Full-Stack AI Apps"]
+        self.currently = "Building explainable AI products & sharpening DSA"
+        self.open_to   = ["ML / Data internships", "Open-source collaboration", "Hackathons"]
 
-    def currently(self):
-        return "Building explainable ML products and sharpening problem-solving on LeetCode & CodeChef"
+    def motto(self):
+        return "Make data explainable, make models useful."
 ```
+
+- 🔭 Working on **explainable, health-tech and well-being focused AI systems**
+- 🧠 Hands-on with the **end-to-end ML workflow** — preprocessing → training → tuning → evaluation → deployment
+- 🏅 **IBM SkillsBuild** ML & Applied AI intern (AICTE × BharatCares)
+- ⚡ Ask me about **Flask, FastAPI, Scikit-learn, Pandas, React + TypeScript**
 
 ---
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
 **Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql&theme=dark" alt="languages"/>
 
-**ML / Data**
+**ML / AI & Data**
 
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=for-the-badge)
-![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=for-the-badge)
+<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,pandas,numpy&theme=dark" alt="ml"/>
 
 **Web & Backend**
 
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+<img src="https://skillicons.dev/icons?i=flask,fastapi,react,ts,tailwind,bootstrap&theme=dark" alt="web"/>
 
-**Databases & Tools**
+**Databases, Cloud & Tools**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,vercel,vscode,github,git&theme=dark" alt="tools"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Power%20BI-0d1117?style=for-the-badge&logo=powerbi&logoColor=39d353"/>
+<img src="https://img.shields.io/badge/Tableau-0d1117?style=for-the-badge&logo=tableau&logoColor=39d353"/>
+<img src="https://img.shields.io/badge/Google%20Colab-0d1117?style=for-the-badge&logo=googlecolab&logoColor=39d353"/>
+<img src="https://img.shields.io/badge/Matplotlib-0d1117?style=for-the-badge&logo=plotly&logoColor=39d353"/>
+<img src="https://img.shields.io/badge/Seaborn-0d1117?style=for-the-badge&logo=python&logoColor=39d353"/>
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
+<tr>
+<td width="50%" valign="top">
 
-### 🩺 ChronoX
-**Chronic Kidney Disease Prediction System**
+### 🩺 ChronoX — CKD Prediction System
+> Web-based Chronic Kidney Disease risk predictor
 
-Web-based CKD risk estimator using calibrated **ANN** and **Logistic Regression** models on nine clinical parameters, with a real-time dashboard showing diagnostic suggestions and comparative metrics (accuracy, precision, recall, F1).
+- Calibrated **ANN + Logistic Regression** models on **9 clinical parameters**
+- Feature scaling, preprocessing & evaluation with Pandas, NumPy, Scikit-learn
+- **Flask** dashboard with real-time predictions, diagnostic suggestions & comparative metrics (accuracy, precision, recall, F1)
 
 `Flask` `Scikit-learn` `ANN` `Pandas` `NumPy` `Bootstrap` `Chart.js`
 
-[🔗 View Repository](https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME_CHRONOX)
+[![Repo](https://img.shields.io/badge/View%20Repo-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ramana-hub15/ChronoX)
 
-   </td>
-    <td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
-### 🔁 Habit Loop Mirror
-**AI-Powered Digital Well-Being & Habit Analysis**
+### 🔁 Habit Loop Mirror — Digital Well-Being Platform
+> Explainable habit insights instead of raw screen-time
 
-Full-stack platform that replaces raw screen-time with explainable insights, detecting notification-triggered habit loops. Includes a "Personal Swap" engine suggesting 2, 10 and 20-minute alternatives, with an offline fallback when AI is unavailable.
+- Detects **notification-triggered habit loops** from app usage data
+- **FastAPI** backend + analytics engine + **"Personal Swap"** engine (2, 10 & 20-min alternatives)
+- **React + TypeScript** dashboard, Supabase JWT auth, CSV import; deployed on **Vercel**, tested with **Pytest**
 
-`FastAPI` `React` `TypeScript` `Tailwind` `Supabase` `Pytest` `Vercel`
+`FastAPI` `React` `TypeScript` `Tailwind` `PostgreSQL` `Supabase`
 
-[🔗 View Repository](https://github.com/YOUR_GITHUB_USERNAME/REPO_NAME_HABIT_LOOP_MIRROR)
+[![Repo](https://img.shields.io/badge/View%20Repo-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ramana-hub15/Habit-Loop-Mirror)
 
-   </td>
-  </tr>
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🌐 Personal Profile Website
+> Responsive personal site showcasing my profile, education, skills, projects and contact info
+
+- Built with **HTML5 & CSS3** as a learning project to explore modern web design
+
+`HTML5` `CSS3`
+
+[![Repo](https://img.shields.io/badge/View%20Repo-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ramana-hub15/Personal_Profile_Website)
+
+</td>
+</tr>
 </table>
 
 ---
 
 ## 💼 Experience
 
-| Role | Organization | Duration |
-|------|--------------|----------|
-| **ML & Applied AI Intern** | IBM SkillsBuild × AICTE × BharatCares | Aug 2026 – Sep 2026 |
-| **ML Training Intern** | Nxtlogic Software Solution | Dec 2025 – Jan 2026 |
-
-- 🧠 End-to-end ML workflow: data preparation → training → evaluation → applications
-- 📊 EDA & preprocessing with Pandas, NumPy, Matplotlib, Seaborn
-- 🎯 Model tuning with K-Fold cross-validation and Grid/Random Search (Regression, Decision Trees, Random Forest, SVM, K-Means)
+| 🗓️ Period | 🏢 Role | 📌 Highlights |
+|:--|:--|:--|
+| **Aug 2026 – Sep 2026** | **ML & Applied AI Intern** — IBM SkillsBuild (AICTE × BharatCares) | 6-week program covering data prep, model training, evaluation & applications |
+| **Dec 2025 – Jan 2026** | **ML Training Intern** — Nxtlogic Software Solution | EDA, Regression / Trees / Random Forest / SVM / K-Means, K-Fold CV, Grid & Random Search |
 
 ---
 
 ## 🏆 Certifications & Achievements
 
-- 🥇 **NPTEL**: Data Analytics with Python (12-week, **Elite** certification)
-- 🛡️ **NPTEL**: Practical Cyber Security for Practitioners (**Top 5%, 91%**)
-- 📈 **NoviTech R&D**: 30-Day Data Analytics Masterclass
-- 📗 **KPR Institute**: Data Analysis using MS Excel (**Grade A**)
-- 🎓 **IBM SkillsBuild**: ML & Applied AI Internship (ID: `BHIBMML00120`)
+- 🥇 **NPTEL** — Data Analytics with Python (12 weeks) · **Elite** certification
+- 🔐 **NPTEL** — Practical Cyber Security for Practitioners · **91% (Top 5%)**
+- 📊 **NoviTech R&D** — 30-Day Masterclass in Data Analytics
+- 📗 **KPR Institute** — Data Analysis Using MS Excel · **Grade A**
 
 ---
 
@@ -143,30 +155,45 @@ Full-stack platform that replaces raw screen-time with explainable insights, det
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=ramana-hub15&show_icons=true&hide_border=false&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&border_color=238636&count_private=true" alt="stats"/>
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramana-hub15&layout=compact&hide_border=false&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&border_color=238636" alt="top langs"/>
 
 <br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=ramana-hub15&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&currStreakNum=C9D1D9&sideLabels=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=238636&border=238636" alt="streak"/>
 
 <br/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR_GITHUB_USERNAME&theme=tokyonight&no-frame=true&row=1&column=7" alt="Trophies" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=ramana-hub15&bg_color=0d1117&color=39d353&line=238636&point=ffffff&area=true&area_color=238636&hide_border=true" alt="activity graph" width="100%"/>
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+## 🐍 Contribution Snake
 
-I'm open to **ML / Data Science / AI internships** and collaborations on applied-AI projects.
+<!-- Needs the GitHub Action from section 2 below -->
+<div align="center">
+  <img src="https://raw.githubusercontent.com/ramana-hub15/ramana-hub15/output/github-snake-dark.svg" alt="snake animation" width="100%"/>
+</div>
 
-📫 **Email:** ramanarajarajan@gmail.com
-💬 **Ask me about:** Machine Learning, Data Analytics, FastAPI + React projects
+---
+
+## 🎯 Currently
+
+- 📚 Deepening **Machine Learning, Deep Learning (TensorFlow / PyTorch)** and **Data Warehousing**
+- 🧩 Solving problems on **LeetCode & CodeChef**
+- 🤝 Looking for **ML / Data Analytics internships** and project collaborations
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,100:0f2027&height=100&section=footer" alt="footer" />
+### 📫 Let's Connect
+
+[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-238636?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramanarajarajan-t-201944330)
+[![Email](https://img.shields.io/badge/Email%20Me-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353)](mailto:ramanarajarajan@gmail.com)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39d353,50:238636,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
+
+<sub>⭐ Thanks for visiting — if something here helps you, drop a star on the repos!</sub>
 
 </div>
