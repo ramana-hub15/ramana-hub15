@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:238636,100:39d353&height=220&section=header&text=Ramanarajarajan%20T&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Building%20projects%20step%20by%20step&descSize=18&descAlignY=58" width="100%" alt="header" />
+
 
 <a href="https://github.com/ramana-hub15">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Ramanarajarajan;AI+%26+DS+Student+%40+KPR+Institute;Interested+in+Machine+Learning+%26+Data+Analytics;Building+projects+step+by+step+%F0%9F%8C%BF" alt="Typing SVG" />
@@ -115,20 +115,7 @@ class Ramanarajarajan:
 
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
 
-### 🌐 Personal Profile Website
-> Responsive personal site showcasing my profile, education, skills, projects and contact info
-
-- Built with **HTML5 & CSS3** as a learning project to explore modern web design
-
-`HTML5` `CSS3`
-
-[![Repo](https://img.shields.io/badge/View%20Repo-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ramana-hub15/Personal_Profile_Website)
-
-</td>
-</tr>
 </table>
 
 ---
@@ -155,8 +142,7 @@ class Ramanarajarajan:
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=ramana-hub15&show_icons=true&hide_border=false&bg_color=0d1117&title_color=39d353&icon_color=39d353&text_color=c9d1d9&border_color=238636&count_private=true" alt="stats"/>
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ramana-hub15&layout=compact&hide_border=false&bg_color=0d1117&title_color=39d353&text_color=c9d1d9&border_color=238636" alt="top langs"/>
+
 
 <br/>
 
@@ -164,20 +150,12 @@ class Ramanarajarajan:
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=ramana-hub15&bg_color=0d1117&color=39d353&line=238636&point=ffffff&area=true&area_color=238636&hide_border=true" alt="activity graph" width="100%"/>
+
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
-
-<!-- Needs the GitHub Action from section 2 below -->
-<div align="center">
-  <img src="https://raw.githubusercontent.com/ramana-hub15/ramana-hub15/output/github-snake-dark.svg" alt="snake animation" width="100%"/>
-</div>
-
----
 
 ## 🎯 Currently
 
