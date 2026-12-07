@@ -6,13 +6,14 @@
 -->
 
 <div align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=200&section=header&reversal=false"
+    width="100%"
+    alt="Pink Waving Header"
+  />
+</div>
 
-<!-- Responsive Pink Banner -->
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=230&section=header&text=RAMANARAJARAJAN%20T&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Aspiring%20Data%20Analyst&descAlignY=58&descSize=16">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=230&section=header&text=RAMANARAJARAJAN%20T&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Aspiring%20Data%20Analyst&descAlignY=58&descSize=16">
-  <img width="100%" alt="Pink Header Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=230&section=header&text=RAMANARAJARAJAN%20T&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student&descAlignY=58&descSize=16">
-</picture>
+
 
 # Hey there, I'm RamanaRajaRajan! 👋
 
@@ -113,18 +114,14 @@
 </div>
 
 ---
-
-## 🏆 Certifications & Achievements
+## 🏆 Certifications & Internship Experience
 
 <div align="center">
 
-| Certification | Organization |
+| Internship | Organization |
 |:---|:---:|
-| Data Analytics with Python – Elite | NPTEL |
-| Practical Cyber Security – Elite + Gold | NPTEL |
-| Data Analysis Using MS Excel – Grade A | KPRIET |
-| 30-Day MasterClass in Data Analytics | NoviTech R&D |
-| Machine Learning & Applied AI Internship | IBM SkillsBuild / AICTE |
+| Machine Learning & Applied AI Intern | IBM SkillsBuild / AICTE |
+| Machine Learning Training Intern | Nxtlogic Software Solution |
 
 </div>
 
@@ -146,8 +143,8 @@
 <img src="https://img.shields.io/badge/LeetCode-Profile-FF69B4?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
 </a>
 
-<a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME">
-<img src="https://img.shields.io/badge/Instagram-Follow-F8BBD0?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram">
+<a href="YOUR_CODECHEF_PROFILE_URL">
+<img src="https://img.shields.io/badge/CODECHEF-PROFILE-EF93C4?style=for-the-badge&logo=codechef&logoColor=white" />
 </a>
 
 <a href="mailto:ramanarajarajan@gmail.com">
