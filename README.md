@@ -124,7 +124,8 @@ A machine learning-based web application that predicts Chronic Kidney Disease ri
 <td width="50%" align="center" valign="top">
 
 <a href="https://github.com/ramana-hub15/habit-loop-mirror-AIML-internship-2026">
-<img src="YOUR_HABIT_LOOP_THUMBNAIL_URL" width="100%" alt="Habit Loop Mirror Project Thumbnail">
+<img src="https://raw.githubusercontent.com/ramana-hub15/ramana-hub15/main/Screenshot%202026-10-07%20110800.png"
+     width="100%" alt="Habit Loop Mirror Project Thumbnail">
 </a>
 
 ### 🧠 Habit Loop Mirror
@@ -147,7 +148,7 @@ An AI-powered digital well-being platform that analyzes screen-time patterns and
 
 
 ---
-## 🏆 Certifications & Internship Experience
+## 🏆 Internship Experience
 
 <div align="center">
 
