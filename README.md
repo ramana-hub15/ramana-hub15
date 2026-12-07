@@ -102,7 +102,9 @@
 <td width="50%" align="center" valign="top">
 
 <a href="https://github.com/ramana-hub15/chronox-ckd-prediction-AIML-internship-2026">
-<img src="YOUR_CHRONOX_THUMBNAIL_URL" width="100%" alt="ChronoX Project Thumbnail">
+<img src="https://raw.githubusercontent.com/ramana-hub15/ramana-hub15/main/Screenshot%202026-12-06%20175920.png"
+     width="100%"
+     alt="ChronoX CKD Prediction System">
 </a>
 
 ### 🩺 ChronoX – CKD Prediction System
