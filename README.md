@@ -1,10 +1,3 @@
-<!--
-  GitHub Profile README
-  Name: RAMANARAJARAJAN T
-  Username: ramana-hub15
-  Theme: Pink / Modern / Professional
--->
-
 <div align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=200&section=header&reversal=false"
@@ -13,8 +6,8 @@
   />
 </div>
 
-
-
+<div align="center">
+  
 # Hey there, I'm RamanaRajaRajan! 👋
 
 ### AI & Data Science Student | Aspiring Data Analyst | Machine Learning Enthusiast
@@ -99,19 +92,57 @@
 
 ---
 
+
 ## 🚀 Featured Projects
 
 <div align="center">
 
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+
 <a href="https://github.com/ramana-hub15/chronox-ckd-prediction-AIML-internship-2026">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ramana-hub15&repo=chronox-ckd-prediction-AIML-internship-2026&theme=omni&border_color=EF93C4" alt="ChronoX Project">
+<img src="YOUR_CHRONOX_THUMBNAIL_URL" width="100%" alt="ChronoX Project Thumbnail">
 </a>
+
+### 🩺 ChronoX – CKD Prediction System
+
+A machine learning-based web application that predicts Chronic Kidney Disease risk using clinical parameters. Features ANN and Logistic Regression models with an interactive dashboard for real-time predictions and performance analysis.
+
+**Tech Stack**
+
+`Python` `Flask` `ANN` `Scikit-learn` `Bootstrap` `Chart.js`
+
+<a href="https://github.com/ramana-hub15/chronox-ckd-prediction-AIML-internship-2026">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+
+<td width="50%" align="center" valign="top">
 
 <a href="https://github.com/ramana-hub15/habit-loop-mirror-AIML-internship-2026">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=ramana-hub15&repo=habit-loop-mirror-AIML-internship-2026&theme=omni&border_color=EF93C4" alt="Habit Loop Mirror Project">
+<img src="YOUR_HABIT_LOOP_THUMBNAIL_URL" width="100%" alt="Habit Loop Mirror Project Thumbnail">
 </a>
 
+### 🧠 Habit Loop Mirror
+
+An AI-powered digital well-being platform that analyzes screen-time patterns and identifies notification-triggered habit loops. Provides explainable insights and personalized alternatives to encourage healthier digital habits.
+
+**Tech Stack**
+
+`Python` `FastAPI` `React` `TypeScript` `Tailwind CSS` `Supabase`
+
+<a href="https://github.com/ramana-hub15/habit-loop-mirror-AIML-internship-2026">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-F8BBD0?style=for-the-badge&logo=github&logoColor=black">
+</a>
+
+</td>
+</tr>
+</table>
+
 </div>
+
 
 ---
 ## 🏆 Certifications & Internship Experience
