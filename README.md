@@ -38,7 +38,9 @@
 </td>
 <td width="35%" align="center" valign="middle">
 
-<img src="https://github.com/ramana-hub15.png" width="190" alt="GitHub Profile Picture">
+<img src="https://raw.githubusercontent.com/ramana-hub15/ramana-hub15/main/Screenshot%202026-07-23%20095912.png"
+     width="190"
+     alt="RamanaRajaRajan Profile Picture">
 
 <br><br>
 
