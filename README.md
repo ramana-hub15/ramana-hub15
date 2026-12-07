@@ -1,82 +1,106 @@
+<!--
+  GitHub Profile README
+  Name: RAMANARAJARAJAN T
+  Username: ramana-hub15
+  Theme: Pink / Modern / Professional
+-->
+
 <div align="center">
 
+<!-- Responsive Pink Banner -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=230&section=header&text=RAMANARAJARAJAN%20T&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Aspiring%20Data%20Analyst&descAlignY=58&descSize=16">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=230&section=header&text=RAMANARAJARAJAN%20T&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student%20%7C%20Aspiring%20Data%20Analyst&descAlignY=58&descSize=16">
+  <img width="100%" alt="Pink Header Banner" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=230&section=header&text=RAMANARAJARAJAN%20T&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=AI%20%26%20Data%20Science%20Student&descAlignY=58&descSize=16">
+</picture>
 
+# Hey there, I'm RamanaRajaRajan! 👋
+
+### AI & Data Science Student | Aspiring Data Analyst | Machine Learning Enthusiast
+
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Passionate+about+Data+Analytics+%F0%9F%93%8A;Exploring+Machine+Learning+%F0%9F%A4%96;Building+Real-World+AI+Projects+%F0%9F%9A%80;Always+Learning+Something+New+%F0%9F%8C%B1" alt="Typing SVG" />
+
+<br>
 
 <a href="https://github.com/ramana-hub15">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=39D353&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B%2C+I'm+Ramanarajarajan;AI+%26+DS+Student+%40+KPR+Institute;Interested+in+Machine+Learning+%26+Data+Analytics;Building+projects+step+by+step+%F0%9F%8C%BF" alt="Typing SVG" />
+<img src="https://img.shields.io/github/followers/ramana-hub15?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1a1a1a" alt="GitHub Followers">
 </a>
-
-<br/>
-
-<a href="https://www.linkedin.com/in/ramanarajarajan-t-201944330">
-  <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=39d353" alt="LinkedIn"/>
+<a href="https://github.com/ramana-hub15?tab=repositories">
+<img src="https://img.shields.io/github/stars/ramana-hub15?label=Stars&style=for-the-badge&color=F8BBD0&labelColor=1a1a1a" alt="GitHub Stars">
 </a>
-<a href="mailto:ramanarajarajan@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353" alt="Gmail"/>
-</a>
-<a href="https://leetcode.com/YOUR_LEETCODE_USERNAME">
-  <img src="https://img.shields.io/badge/LeetCode-0d1117?style=for-the-badge&logo=leetcode&logoColor=39d353" alt="LeetCode"/>
-</a>
-<a href="https://www.codechef.com/users/YOUR_CODECHEF_USERNAME">
-  <img src="https://img.shields.io/badge/CodeChef-0d1117?style=for-the-badge&logo=codechef&logoColor=39d353" alt="CodeChef"/>
-</a>
-<img src="https://komarev.com/ghpvc/?username=ramana-hub15&label=Profile%20Views&color=238636&style=for-the-badge" alt="views"/>
+<img src="https://komarev.com/ghpvc/?username=ramana-hub15&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile Views">
 
 </div>
 
 ---
 
-## 🌱 About Me
+## 👨‍💻 About Me
 
-```python
-class Ramanarajarajan:
-    def __init__(self):
-        self.github    = "ramana-hub15"
-        self.role      = "B.Tech AI & Data Science Student (2024 – 2028)"
-        self.college   = "KPR Institute of Engineering and Technology, Coimbatore"
-        self.cgpa      = 8.66
-        self.focus     = ["Machine Learning", "Applied AI", "Data Analytics", "Full-Stack AI Apps"]
-        self.currently = "Building explainable AI products & sharpening DSA"
-        self.open_to   = ["ML / Data internships", "Open-source collaboration", "Hackathons"]
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-    def motto(self):
-        return "Make data explainable, make models useful."
-```
+- 🎓 Pursuing **B.Tech Artificial Intelligence and Data Science** at KPR Institute of Engineering and Technology.
+- 📊 Interested in **Data Analytics, Machine Learning, and Artificial Intelligence**.
+- 🐍 Experienced in Python, SQL, data preprocessing, EDA, and data visualization.
+- 🤖 Exploring machine learning algorithms and AI-powered applications.
+- 💡 Passionate about transforming raw data into meaningful insights.
+- 🚀 Building practical projects to solve real-world problems.
+- 🌱 Continuously learning and improving my technical skills.
+- 🎯 Career Goal: To become a skilled Data Analyst and Machine Learning Professional.
 
-- 🔭 Working on **explainable, health-tech and well-being focused AI systems**
-- 🧠 Hands-on with the **end-to-end ML workflow** — preprocessing → training → tuning → evaluation → deployment
-- 🏅 **IBM SkillsBuild** ML & Applied AI intern (AICTE × BharatCares)
-- ⚡ Ask me about **Flask, FastAPI, Scikit-learn, Pandas, React + TypeScript**
+</td>
+<td width="35%" align="center" valign="middle">
+
+<img src="https://github.com/ramana-hub15.png" width="190" alt="GitHub Profile Picture">
+
+<br><br>
+
+**RamanaRajaRajan T**
+
+*Learning • Building • Growing*
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Tools
 
 <div align="center">
 
-**Languages**
+### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css,mysql&theme=dark" alt="languages"/>
+<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=light" />
 
-**ML / AI & Data**
+### Data Analytics & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,pandas,numpy&theme=dark" alt="ml"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=light" />
 
-**Web & Backend**
+### Frameworks & Databases
 
-<img src="https://skillicons.dev/icons?i=flask,fastapi,react,ts,tailwind,bootstrap&theme=dark" alt="web"/>
+<img src="https://skillicons.dev/icons?i=flask,fastapi,mysql,mongodb,postgres&theme=light" />
 
-**Databases, Cloud & Tools**
+### Development Tools
 
-<img src="https://skillicons.dev/icons?i=mysql,mongodb,postgres,supabase,vercel,vscode,github,git&theme=dark" alt="tools"/>
+<img src="https://skillicons.dev/icons?i=vscode,github,git,anaconda&theme=light" />
 
-<br/>
+<br>
 
-<img src="https://img.shields.io/badge/Power%20BI-0d1117?style=for-the-badge&logo=powerbi&logoColor=39d353"/>
-<img src="https://img.shields.io/badge/Tableau-0d1117?style=for-the-badge&logo=tableau&logoColor=39d353"/>
-<img src="https://img.shields.io/badge/Google%20Colab-0d1117?style=for-the-badge&logo=googlecolab&logoColor=39d353"/>
-<img src="https://img.shields.io/badge/Matplotlib-0d1117?style=for-the-badge&logo=plotly&logoColor=39d353"/>
-<img src="https://img.shields.io/badge/Seaborn-0d1117?style=for-the-badge&logo=python&logoColor=39d353"/>
+**Other Skills**
+
+`Pandas` · `NumPy` · `Matplotlib` · `Seaborn` · `Power BI` · `Tableau` · `Statistics` · `EDA` · `Data Cleaning` · `Data Preprocessing`
+
+</div>
+
+---
+
+## 🔥 GitHub Contribution Streak
+
+<div align="center">
+
+<img width="75%" src="https://streak-stats.demolab.com?user=ramana-hub15&theme=omni&background=151515&border=EF93C4&stroke=F8BBD0&ring=FF69B4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=F8BBD0" alt="GitHub Streak Stats">
 
 </div>
 
@@ -84,94 +108,74 @@ class Ramanarajarajan:
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### 🩺 ChronoX — CKD Prediction System
-> Web-based Chronic Kidney Disease risk predictor
-
-- Calibrated **ANN + Logistic Regression** models on **9 clinical parameters**
-- Feature scaling, preprocessing & evaluation with Pandas, NumPy, Scikit-learn
-- **Flask** dashboard with real-time predictions, diagnostic suggestions & comparative metrics (accuracy, precision, recall, F1)
-
-`Flask` `Scikit-learn` `ANN` `Pandas` `NumPy` `Bootstrap` `Chart.js`
-
-[![Repo](https://img.shields.io/badge/View%20Repo-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ramana-hub15/ChronoX)
-
-</td>
-<td width="50%" valign="top">
-
-### 🔁 Habit Loop Mirror — Digital Well-Being Platform
-> Explainable habit insights instead of raw screen-time
-
-- Detects **notification-triggered habit loops** from app usage data
-- **FastAPI** backend + analytics engine + **"Personal Swap"** engine (2, 10 & 20-min alternatives)
-- **React + TypeScript** dashboard, Supabase JWT auth, CSV import; deployed on **Vercel**, tested with **Pytest**
-
-`FastAPI` `React` `TypeScript` `Tailwind` `PostgreSQL` `Supabase`
-
-[![Repo](https://img.shields.io/badge/View%20Repo-238636?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ramana-hub15/Habit-Loop-Mirror)
-
-</td>
-</tr>
-
-</table>
-
----
-
-## 💼 Experience
-
-| 🗓️ Period | 🏢 Role | 📌 Highlights |
-|:--|:--|:--|
-| **Aug 2026 – Sep 2026** | **ML & Applied AI Intern** — IBM SkillsBuild (AICTE × BharatCares) | 6-week program covering data prep, model training, evaluation & applications |
-| **Dec 2025 – Jan 2026** | **ML Training Intern** — Nxtlogic Software Solution | EDA, Regression / Trees / Random Forest / SVM / K-Means, K-Fold CV, Grid & Random Search |
-
----
-
-## 🏆 Certifications & Achievements
-
-- 🥇 **NPTEL** — Data Analytics with Python (12 weeks) · **Elite** certification
-- 🔐 **NPTEL** — Practical Cyber Security for Practitioners · **91% (Top 5%)**
-- 📊 **NoviTech R&D** — 30-Day Masterclass in Data Analytics
-- 📗 **KPR Institute** — Data Analysis Using MS Excel · **Grade A**
-
----
-
-## 📊 GitHub Stats
-
 <div align="center">
 
+<a href="https://github.com/ramana-hub15/chronox-ckd-prediction-AIML-internship-2026">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ramana-hub15&repo=chronox-ckd-prediction-AIML-internship-2026&theme=omni&border_color=EF93C4" alt="ChronoX Project">
+</a>
 
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=ramana-hub15&background=0D1117&ring=39D353&fire=39D353&currStreakLabel=39D353&currStreakNum=C9D1D9&sideLabels=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=238636&border=238636" alt="streak"/>
-
-<br/>
-
-
+<a href="https://github.com/ramana-hub15/habit-loop-mirror-AIML-internship-2026">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=ramana-hub15&repo=habit-loop-mirror-AIML-internship-2026&theme=omni&border_color=EF93C4" alt="Habit Loop Mirror Project">
+</a>
 
 </div>
 
 ---
 
-
-## 🎯 Currently
-
-- 📚 Deepening **Machine Learning, Deep Learning (TensorFlow / PyTorch)** and **Data Warehousing**
-- 🧩 Solving problems on **LeetCode & CodeChef**
-- 🤝 Looking for **ML / Data Analytics internships** and project collaborations
+## 🏆 Certifications & Achievements
 
 <div align="center">
 
-### 📫 Let's Connect
+| Certification | Organization |
+|:---|:---:|
+| Data Analytics with Python – Elite | NPTEL |
+| Practical Cyber Security – Elite + Gold | NPTEL |
+| Data Analysis Using MS Excel – Grade A | KPRIET |
+| 30-Day MasterClass in Data Analytics | NoviTech R&D |
+| Machine Learning & Applied AI Internship | IBM SkillsBuild / AICTE |
 
-[![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-238636?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramanarajarajan-t-201944330)
-[![Email](https://img.shields.io/badge/Email%20Me-0d1117?style=for-the-badge&logo=gmail&logoColor=39d353)](mailto:ramanarajarajan@gmail.com)
+</div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:39d353,50:238636,100:0d1117&height=120&section=footer" width="100%" alt="footer"/>
+---
 
-<sub>⭐ Thanks for visiting — if something here helps you, drop a star on the repos!</sub>
+## 🌐 Connect With Me
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/ramanarajarajan-t-201944330">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<a href="https://github.com/ramana-hub15">
+<img src="https://img.shields.io/badge/GitHub-Follow-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub">
+</a>
+
+<a href="https://leetcode.com/u/Ramanarajarajan_15/">
+<img src="https://img.shields.io/badge/LeetCode-Profile-FF69B4?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
+</a>
+
+<a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME">
+<img src="https://img.shields.io/badge/Instagram-Follow-F8BBD0?style=for-the-badge&logo=instagram&logoColor=black" alt="Instagram">
+</a>
+
+<a href="mailto:ramanarajarajan@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=black" alt="Email">
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💗 Thanks for Visiting My Profile!
+
+**"Turning Data into Insights, and Ideas into Innovation."**
+
+⭐ If you find my projects interesting, consider giving them a star!
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=120&section=footer" width="100%" alt="Pink Footer Banner">
 
 </div>
