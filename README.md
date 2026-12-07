@@ -136,7 +136,7 @@ An AI-powered digital well-being platform that analyzes screen-time patterns and
 
 **Tech Stack**
 
-`Python` `FastAPI` `React` `TypeScript` `Tailwind CSS` `Supabase`
+`Python` `FastAPI` `React` `TypeScript` `Tailwind CSS` `Supabase` 
 
 <a href="https://github.com/ramana-hub15/habit-loop-mirror-AIML-internship-2026">
 <img src="https://img.shields.io/badge/VIEW%20PROJECT-F8BBD0?style=for-the-badge&logo=github&logoColor=black">
