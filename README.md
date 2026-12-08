@@ -38,10 +38,13 @@
 <td width="35%" align="center" valign="middle"
     style="text-align:center; vertical-align:middle;">
 
-  <img src="https://raw.githubusercontent.com/ramana-hub15/ramana-hub15/main/Screenshot%202026-07-23%20095912.png"
-       width="190"
-       alt="RamanaRajaRajan Profile Picture">
-
+  <div align="center">
+    <img
+      src="https://raw.githubusercontent.com/ramana-hub15/ramana-hub15/main/Screenshot%202026-07-23%20095912.png"
+      width="190"
+      alt="RamanaRajaRajan Profile Picture"
+    />
+    
   <br><br>
 
   **RamanaRajaRajan T**
