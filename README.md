@@ -1,8 +1,9 @@
+
 <div align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=200&section=header&reversal=false"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:2E7D32,50:A5D6A7,100:66BB6A&height=200&section=header&reversal=false"
     width="100%"
-    alt="Pink Waving Header"
+    alt="Green Waving Header"
   />
 </div>
 
@@ -12,7 +13,7 @@
 
 ### AI & Data Science Student | Aspiring Data Analyst | Machine Learning Enthusiast
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Passionate+about+Data+Analytics+%F0%9F%93%8A;Exploring+Machine+Learning+%F0%9F%A4%96;Building+Real-World+AI+Projects+%F0%9F%9A%80;Always+Learning+Something+New+%F0%9F%8C%B1" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=66BB6A&center=true&vCenter=true&width=650&lines=Passionate+about+Data+Analytics+%F0%9F%93%8A;Exploring+Machine+Learning+%F0%9F%A4%96;Building+Real-World+AI+Projects+%F0%9F%9A%80;Always+Learning+Something+New+%F0%9F%8C%B1" alt="Typing SVG" />
 
 <br>
 
@@ -90,8 +91,7 @@
 
 <div align="center">
 
-<img width="75%" src="https://streak-stats.demolab.com?user=ramana-hub15&theme=omni&background=151515&border=EF93C4&stroke=F8BBD0&ring=FF69B4&fire=FF69B4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=F8BBD0" alt="GitHub Streak Stats">
-
+<img width="75%" src="https://streak-stats.demolab.com?user=ramana-hub15&theme=dark&background=151515&border=2E7D32&stroke=A5D6A7&ring=66BB6A&fire=66BB6A&currStreakNum=66BB6A&sideNums=66BB6A&currStreakLabel=66BB6A&sideLabels=A5D6A7&dates=A5D6A7" alt="GitHub Streak Stats">
 </div>
 
 ---
@@ -120,7 +120,7 @@ A machine learning-based web application that predicts Chronic Kidney Disease ri
 `Python` `Flask` `ANN` `Scikit-learn` `Bootstrap` `Chart.js`
 
 <a href="https://github.com/ramana-hub15/chronox-ckd-prediction-AIML-internship-2026">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-EF93C4?style=for-the-badge&logo=github&logoColor=white">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-2E7D32?style=for-the-badge&logo=github&logoColor=white">
 </a>
 
 </td>
@@ -141,7 +141,7 @@ An AI-powered digital well-being platform that analyzes screen-time patterns and
 `Python` `FastAPI` `React` `TypeScript` `Tailwind CSS` `Supabase` 
 
 <a href="https://github.com/ramana-hub15/habit-loop-mirror-AIML-internship-2026">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-F8BBD0?style=for-the-badge&logo=github&logoColor=black">
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-A5D6A7?style=for-the-badge&logo=github&logoColor=black">
 </a>
 
 </td>
@@ -170,23 +170,23 @@ An AI-powered digital well-being platform that analyzes screen-time patterns and
 <div align="center">
 
 <a href="https://www.linkedin.com/in/ramanarajarajan-t-201944330">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-2E7D32?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
 
 <a href="https://github.com/ramana-hub15">
-<img src="https://img.shields.io/badge/GitHub-Follow-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub">
+<img src="https://img.shields.io/badge/GitHub-Follow-A5D6A7?style=for-the-badge&logo=github&logoColor=black" alt="GitHub">
 </a>
 
 <a href="https://leetcode.com/u/Ramanarajarajan_15/">
-<img src="https://img.shields.io/badge/LeetCode-Profile-FF69B4?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
+<img src="https://img.shields.io/badge/LeetCode-Profile-66BB6A?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode">
 </a>
 
 <a href="YOUR_CODECHEF_PROFILE_URL">
-<img src="https://img.shields.io/badge/CODECHEF-PROFILE-EF93C4?style=for-the-badge&logo=codechef&logoColor=white" />
+<img src="https://img.shields.io/badge/CODECHEF-PROFILE-2E7D32?style=for-the-badge&logo=codechef&logoColor=white" />
 </a>
 
 <a href="mailto:ramanarajarajan@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=black" alt="Email">
+<img src="https://img.shields.io/badge/Email-Contact-A5D6A7?style=for-the-badge&logo=gmail&logoColor=black" alt="Email">
 </a>
 
 </div>
@@ -195,7 +195,7 @@ An AI-powered digital well-being platform that analyzes screen-time patterns and
 
 <div align="center">
 
-### 💗 Thanks for Visiting My Profile!
+### 💚 Thanks for Visiting My Profile!
 
 **"Turning Data into Insights, and Ideas into Innovation."**
 
@@ -203,6 +203,6 @@ An AI-powered digital well-being platform that analyzes screen-time patterns and
 
 <br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=120&section=footer" width="100%" alt="Pink Footer Banner">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2E7D32,50:A5D6A7,100:66BB6A&height=120&section=footer" width="100%" alt="Green Footer Banner">
 
 </div>
