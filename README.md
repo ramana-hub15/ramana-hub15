@@ -47,7 +47,7 @@
     />
   <br><br>
 
-  **RamanaRajaRajan T**
+  **Ramanarajarajan T**
 
   *Learning • Building • Growing*
 
