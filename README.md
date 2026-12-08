@@ -35,18 +35,18 @@
 - 🌱 Continuously learning and improving my technical skills.
 - 🎯 Career Goal: To become a skilled Data Analyst and Machine Learning Professional.
 
-</td>
-<td width="35%" align="center" valign="middle">
+<td width="35%" align="center" valign="middle"
+    style="text-align:center; vertical-align:middle;">
 
-<img src="https://raw.githubusercontent.com/ramana-hub15/ramana-hub15/main/Screenshot%202026-07-23%20095912.png"
-     width="190"
-     alt="RamanaRajaRajan Profile Picture">
+  <img src="https://raw.githubusercontent.com/ramana-hub15/ramana-hub15/main/Screenshot%202026-07-23%20095912.png"
+       width="190"
+       alt="RamanaRajaRajan Profile Picture">
 
-<br><br>
+  <br><br>
 
-**RamanaRajaRajan T**
+  **RamanaRajaRajan T**
 
-*Learning • Building • Growing*
+  *Learning • Building • Growing*
 
 </td>
 </tr>
